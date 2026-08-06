@@ -1,5 +1,8 @@
 # Reaction GIF Guard
 
+> **🤖 100% vibe coded** — designed, built, debugged and verified with AI agents.
+> No humans were harmed (or hand-coded) in the making of this extension.
+
 A Firefox extension (Manifest V3) that blocks annoying, repetitive reaction GIFs on
 Reddit — the kind people spam in comment threads (Giphy/Tenor picker GIFs, `.gif`
 uploads). Meme GIF **posts** are left alone by default.
