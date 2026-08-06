@@ -1,0 +1,12 @@
+{
+  "name": "reddit-gif-guard-tests",
+  "private": true,
+  "version": "1.0.0",
+  "description": "jsdom tests for the Reaction GIF Guard content script",
+  "scripts": {
+    "test": "node --test dom.test.js"
+  },
+  "dependencies": {
+    "jsdom": "^30.0.1"
+  }
+}

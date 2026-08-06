@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+  <title>Reaction GIF Guard</title>
+</head>
+<body>
+  <h1>⛔ Reaction GIF Guard</h1>
+
+  <label class="row toggle">
+    <input type="checkbox" id="enabled">
+    <span><b>Enabled</b><small>Block reaction GIFs on Reddit</small></span>
+  </label>
+
+  <fieldset>
+    <legend>Where</legend>
+    <label class="row"><input type="radio" name="scope" value="comments"><span><b>Comments only</b><small>Kill reaction GIFs, keep meme GIF posts</small></span></label>
+    <label class="row"><input type="radio" name="scope" value="everywhere"><span><b>Everywhere</b><small>Block GIFs in posts too</small></span></label>
+  </fieldset>
+
+  <fieldset>
+    <legend>Policy</legend>
+    <label class="row"><input type="radio" name="policy" value="block-all"><span><b>Block all GIFs</b><small>Nuke every reaction GIF instantly</small></span></label>
+    <label class="row"><input type="radio" name="policy" value="dupes-only"><span><b>Only hide repeats</b><small>Keep the first, block the rest</small></span></label>
+    <label class="row dup-threshold">
+      <span>Hide from occurrence #</span>
+      <input type="number" id="dupThreshold" min="2" max="10">
+    </label>
+  </fieldset>
+
+  <label class="row toggle">
+    <input type="checkbox" id="hidePickerButton">
+    <span><b>Hide GIF picker button</b><small>Remove the GIF button from the comment box</small></span>
+  </label>
+
+  <footer>
+    <span id="total">Blocked so far: 0</span>
+    <button id="reset" type="button">Reset count</button>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
